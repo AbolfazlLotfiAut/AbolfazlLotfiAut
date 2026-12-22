@@ -1,6 +1,7 @@
 # Abolfazl Lotfi
 
-**Mechanical Engineering Student · Amirkabir University of Technology (Tehran Polytechnic)**
+**Mechanical Engineering B.SC Student · Amirkabir University of Technology (Tehran Polytechnic)**
+**Mechanical Engineering M.SC Student · University of Tehran**
 
 I am interested in the intersection of mechanical engineering, intelligent systems, and computational science. My goal is to develop engineering solutions grounded in physical principles, numerical methods, and artificial intelligence.
 
